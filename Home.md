@@ -17,9 +17,10 @@ After installation a new menu appears :
 3. Generate Wing : generate the wing based on the parameters in the sheet AirPlaneData
 4. Generat Wing Rib : under developement
 
--you can choose the decomposition of the wing panel : cell B3
--you can choose the number of profil : cell B4
--you can choose the profils you want to import : B6 (.dat format), two profils are installed with the workbench (eppler 205 and eppler 207); If you want use another profil simply download it in the folder : wingribprofil
+* you can choose the decomposition of the wing panel : cell B3
+* you can choose the number of profil : cell B4
+* you can choose the profils you want to import : B6 (.dat format), two profils are installed with the workbench (eppler 205 and eppler 207); 
+_If you want use another profil simply download it in the folder : wingribprofil_
 
 # Release Notes
 
