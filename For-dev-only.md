@@ -2,8 +2,9 @@
 
 InitGui.py
 
-airPlaneAirFoil.py
+airPlaneAirFoil.py : code to read a rib DAT file
 
+airPlaneAirFoilNaca.py : code to generate NACA rib
 
 airPlaneDesignInitPlane.py : V0.1, not use in V0.2
 
