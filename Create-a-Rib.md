@@ -1,1 +1,0 @@
-You can creat a rib by usign an existing DAT file or by using the NACA Wizard. 
